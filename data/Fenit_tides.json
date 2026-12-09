@@ -3,8 +3,6 @@
   "longitude": -9.8644,
   "latitude": 52.27129,
   "high_tides_utc": [
-    "2026-12-09T04:45",
-    "2026-12-09T17:10",
     "2026-12-10T05:20",
     "2026-12-10T17:45",
     "2026-12-11T05:55",
@@ -174,11 +172,11 @@
     "2027-03-06T03:55",
     "2027-03-06T16:15",
     "2027-03-07T04:25",
-    "2027-03-07T16:45"
+    "2027-03-07T16:45",
+    "2027-03-08T04:55",
+    "2027-03-08T17:15"
   ],
   "low_tides_utc": [
-    "2026-12-08T22:30",
-    "2026-12-09T10:55",
     "2026-12-09T23:05",
     "2026-12-10T11:30",
     "2026-12-10T23:40",
@@ -349,8 +347,10 @@
     "2027-03-06T10:05",
     "2027-03-06T22:15",
     "2027-03-07T10:35",
-    "2027-03-07T22:45"
+    "2027-03-07T22:45",
+    "2027-03-08T11:00",
+    "2027-03-08T23:15"
   ],
-  "generated_at_utc": "2026-12-08T17:49:40Z",
-  "source_url": "https://erddap.marine.ie/erddap/tabledap/IMI_TidePrediction_HighLow.json?stationID%2Ctime%2Clongitude%2Clatitude%2Ctide_time_category&time%3E=2026-12-08T00%3A00%3A00Z&time%3C=2027-03-08T00%3A00%3A00Z&distinct()"
+  "generated_at_utc": "2026-12-09T20:09:48Z",
+  "source_url": "https://erddap.marine.ie/erddap/tabledap/IMI_TidePrediction_HighLow.json?stationID%2Ctime%2Clongitude%2Clatitude%2Ctide_time_category&time%3E=2026-12-09T00%3A00%3A00Z&time%3C=2027-03-09T00%3A00%3A00Z&distinct()"
 }
