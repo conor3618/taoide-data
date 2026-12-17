@@ -1,5 +1,7 @@
 # taoide-data
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=ireland-tides)
+
 Automated tide predictions for Irish coastal stations, updated daily from the [Irish Marine Institute](https://www.marine.ie/) via their ERDDAP API.
 
 ## Data
